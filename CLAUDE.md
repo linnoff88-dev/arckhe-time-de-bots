@@ -5,7 +5,7 @@ agendadas, respondendo pela ASSINATURA do Claude ou do Codex (login do CLI, nunc
 Roda no Linux (testado ARM64), no Mac e numa VPS (tela virtual + noVNC só em 127.0.0.1, acesso por túnel SSH).
 Várias instâncias = vários times separados (dados em `~/.local/share/time-de-bots/<instância>`).
 
-- Conta/autor: `inematds <inematds@gmail.com>`. Pages da raiz; guia em `guia/` (+ `guia/en/`, `guia/es/`).
+- Conta/autor: `linnoff88-dev <linnoff88-dev@gmail.com>`. Pages da raiz; guia em `guia/` (+ `guia/en/`, `guia/es/`).
 - `app/` = código de terceiros sob MIT: manter `app/LICENSE` e `app/THIRD_PARTY_NOTICES.md` intactos (exigência da licença).
   Mudanças nossas no app: só nome visível (edition.json, index.html, store.mjs, main.cjs, package.json). Listar novas em `kit/MUDANCAS-NO-APP.md`.
 - Sem citar fonte (vídeo/curso de terceiro) no README, guia, portal ou Telegram. Nêo chamar de "clone" de produto nenhum.

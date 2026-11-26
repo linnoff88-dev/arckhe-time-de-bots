@@ -1,12 +1,12 @@
 ï»¿# Time de Bots ê¢â¬â seus bots no computador e na VPS, pela sua assinatura
 
-[![Time de Bots](guia/assets/banner.jpg)](https://inematds.github.io/time-de-bots/guia/)
+[![Time de Bots](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
 ## O que êÂ©
 
-O Time de Bots êÂ© um kit gratuito do INEMA que instala um painel de bots no seu computador Linux ou Mac, ou
+O Time de Bots êÂ© um kit gratuito do ARCKHÉ que instala um painel de bots no seu computador Linux ou Mac, ou
 numa VPS. Cada bot tem nome, avatar, papel, memêÂ³ria e tarefas agendadas, e vocêÂªs conversam sozinhos ou em
 grupo (`@bot`). As respostas vêÂªm da **sua assinatura** do Claude ou do Codex, pelo login normal do programa
 oficial, sem chave de API e sem cobranêÂ§a por uso. VocêÂª pode ter vêÂ¡rios times separados na mesma mêÂ¡quina.
@@ -14,7 +14,7 @@ Precisa de Node.js 22+ e de uma conta Claude ou ChatGPT com Codex.
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/time-de-bots/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ## O que tem aqui
 
@@ -41,7 +41,7 @@ Quem faz: ê°Å¸Â§Â  vocêÂª numa sessêÂ£o com o assistente ê�
 
 | # | Passo | Comando / arquivo | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/time-de-bots.git && cd time-de-bots` | ê°Å¸Â§Â  |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/time-de-bots.git && cd time-de-bots` | ê°Å¸Â§Â  |
 | 2 | Instalar e testar (193 testes) | `kit/instalar.sh` | ê¢Å¡â¢ê¯Â¸Â |
 | 3 | Entrar na sua conta (uma vez, no terminal) | `claude` ou `codex login` | ê°Å¸Â§Â  |
 | 4 | Conferir uma resposta real pela assinatura | `node kit/scripts/conferir-resposta.mjs` | ê¢Å¡â¢ê¯Â¸Â |
@@ -84,12 +84,12 @@ Quem faz: ê°Å¸Â§Â  vocêÂª numa sessêÂ£o com o assistente ê�
 
 ## LicenêÂ§a
 
-Kit, guia e prompts do INEMA: [MIT](LICENSE). O app em `app/` tem a prêÂ³pria licenêÂ§a MIT e avisos de terceiros
+Kit, guia e prompts do ARCKHÉ: [MIT](LICENSE). O app em `app/` tem a prêÂ³pria licenêÂ§a MIT e avisos de terceiros
 (`app/LICENSE`, `app/THIRD_PARTY_NOTICES.md`), mantidos como a licenêÂ§a pede.
 
 ---
 
-Feito pelo [INEMA.CLUB](https://inema.club).
+Feito pelo [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 

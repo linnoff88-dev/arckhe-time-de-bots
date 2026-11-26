@@ -5,7 +5,7 @@ mantidos como a licença exige). Mudamos só o que aparece na tela:
 
 | Arquivo | Mudança |
 |---|---|
-| `app/edition.json` | nome "Time de Bots", pasta de dados "Time de Bots", id `club.inema.timedebots` |
+| `app/edition.json` | nome "Time de Bots", pasta de dados "Time de Bots", id `club.ARCKHÉ.timedebots` |
 | `app/package.json` | `name`, `productName` e endereços do repositório (apontam para este kit) |
 | `app/README.md` | trocado por uma nota curta em português apontando para o kit |
 | `app/DISCLAIMER.md` | lista de marcas sem afiliaçêo encurtada |

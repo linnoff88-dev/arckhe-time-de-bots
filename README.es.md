@@ -1,12 +1,12 @@
 # Time de Bots — tus bots en la computadora y en la VPS, con tu suscripción
 
-[![Time de Bots](guia/assets/banner-es.jpg)](https://inematds.github.io/time-de-bots/guia/es/)
+[![Time de Bots](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-Time de Bots ("Equipo de Bots" en portugués) es un kit gratuito de INEMA que instala un panel de bots en tu
+Time de Bots ("Equipo de Bots" en portugués) es un kit gratuito de ARCKHÉ que instala un panel de bots en tu
 computadora Linux o Mac, o en una VPS. Cada bot tiene nombre, avatar, rol, memoria y tareas programadas, y
 conversan solos o en grupo (`@bot`). Las respuestas vienen de **tu suscripción** de Claude o de Codex, con el
 login normal del programa oficial, sin clave de API y sin cobro por uso. Puedes tener varios equipos separados
@@ -14,7 +14,7 @@ en la misma máquina. Necesitas Node.js 22+ y una cuenta de Claude o de ChatGPT 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/time-de-bots/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 ## Qué hay aquí
 
@@ -41,7 +41,7 @@ Quién lo hace: 🧠 tú en una sesión con el asistente · ⚙️ script del ki
 
 | # | Paso | Comando / archivo | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/time-de-bots.git && cd time-de-bots` | 🧠 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/time-de-bots.git && cd time-de-bots` | 🧠 |
 | 2 | Instalar y probar (193 pruebas) | `kit/instalar.sh` | ⚙️ |
 | 3 | Entrar a tu cuenta (una vez, en la terminal) | `claude` o `codex login` | 🧠 |
 | 4 | Verificar una respuesta real con la suscripción | `node kit/scripts/conferir-resposta.mjs` | ⚙️ |
@@ -84,9 +84,9 @@ Quién lo hace: 🧠 tú en una sesión con el asistente · ⚙️ script del ki
 
 ## Licencia
 
-Kit, guía y prompts de INEMA: [MIT](LICENSE). La app en `app/` tiene su propia licencia MIT y avisos de terceros
+Kit, guía y prompts de ARCKHÉ: [MIT](LICENSE). La app en `app/` tiene su propia licencia MIT y avisos de terceros
 (`app/LICENSE`, `app/THIRD_PARTY_NOTICES.md`), mantenidos como la licencia lo pide.
 
 ---
 
-Hecho por [INEMA.CLUB](https://inema.club).
+Hecho por [ARCKHÉ AI](https://ARCKHÉ AI).

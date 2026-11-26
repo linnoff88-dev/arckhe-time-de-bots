@@ -34,10 +34,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/inematds/time-de-bots.git"
+    "url": "git+https://github.com/linnoff88-dev/time-de-bots.git"
   },
-  "homepage": "https://inematds.github.io/time-de-bots/guia/",
+  "homepage": "https://linnoff88-dev.github.io/arckhe-/guia/",
   "bugs": {
-    "url": "https://github.com/inematds/time-de-bots/issues"
+    "url": "https://github.com/linnoff88-dev/time-de-bots/issues"
   }
 }

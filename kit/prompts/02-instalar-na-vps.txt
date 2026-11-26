@@ -1,6 +1,6 @@
 Quero o Time de Bots numa VPS Ubuntu 24.04 ou mais nova, ligado 24 h e acessado só por túnel SSH.
 
-Eu já entrei no servidor por SSH com um usuário comum que tem sudo (nêo root). Clone https://github.com/inematds/time-de-bots.git em ~/time-de-bots (o serviço espera esse caminho). Leia README.md e todos os arquivos de kit/vps/ antes de agir.
+Eu já entrei no servidor por SSH com um usuário comum que tem sudo (nêo root). Clone https://github.com/linnoff88-dev/time-de-bots.git em ~/time-de-bots (o serviço espera esse caminho). Leia README.md e todos os arquivos de kit/vps/ antes de agir.
 
 Rode kit/vps/instalar-vps.sh e me mostre o resultado. Nêo abra nenhuma porta no firewall e nêo troque nada para 0.0.0.0: VNC e navegador devem ficar em 127.0.0.1.
 
