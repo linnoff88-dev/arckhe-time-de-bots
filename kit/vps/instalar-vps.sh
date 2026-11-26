@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Prepara um servidor Ubuntu 24.04+ (VPS) para o Time de Bots.
-# Rode COM SEU USUÁRIO (não root), que precisa ter sudo. Ele:
+# Rode COM SEU USUÁRIO (nêo root), que precisa ter sudo. Ele:
 #   1) instala tela virtual, VNC, noVNC e as bibliotecas do Electron (sudo apt);
 #   2) instala Node 22 se faltar;
 #   3) deixa seus serviços rodando mesmo depois que você sair do SSH (linger);
 #   4) roda kit/instalar.sh (dependências + testes do app).
-# Não abre nenhuma porta no firewall: o acesso é só por túnel SSH.
+# Nêo abre nenhuma porta no firewall: o acesso é só por túnel SSH.
 set -euo pipefail
-[ "$(id -u)" -ne 0 ] || { echo "Rode com um usuário comum (com sudo), não como root." >&2; exit 1; }
+[ "$(id -u)" -ne 0 ] || { echo "Rode com um usuário comum (com sudo), nêo como root." >&2; exit 1; }
 kit="$(cd "$(dirname "$0")/.." && pwd)"
 
 echo "1/4 Pacotes do sistema"

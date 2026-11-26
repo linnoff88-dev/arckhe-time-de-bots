@@ -32,4 +32,4 @@ ip=$(hostname -I 2>/dev/null | awk '{print $1}')
 echo
 echo "Instância '$nome' ligada. No SEU computador, abra o túnel:"
 echo "   ssh -N -L $PORTA_WEB:127.0.0.1:$PORTA_WEB $(whoami)@${ip:-SEU_SERVIDOR}"
-echo "e no navegador:  http://localhost:$PORTA_WEB/vnc.html  (botão Connect)"
+echo "e no navegador:  http://localhost:$PORTA_WEB/vnc.html  (botêo Connect)"

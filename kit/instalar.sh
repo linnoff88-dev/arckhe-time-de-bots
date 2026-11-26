@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Instala o Time de Bots nesta máquina (Linux ou Mac) e confere se está tudo certo.
-# Não entra em nenhuma conta e não usa chave de API: o login é seu, no Claude Code ou no Codex.
+# Nêo entra em nenhuma conta e nêo usa chave de API: o login é seu, no Claude Code ou no Codex.
 set -euo pipefail
 aqui="$(cd "$(dirname "$0")" && pwd)"
 app="$aqui/../app"
@@ -37,7 +37,7 @@ echo "Login (feito por você, no terminal, uma vez só):"
 if command -v claude >/dev/null; then
   claude auth status --json 2>/dev/null | grep -q '"loggedIn": *true' && ok "Claude Code logado" || falta "rode: claude   (e entre com a sua conta Claude)"
 else
-  falta "Claude Code não instalado: https://code.claude.com/docs/en/setup  (ou use o Codex)"
+  falta "Claude Code nêo instalado: https://code.claude.com/docs/en/setup  (ou use o Codex)"
 fi
 command -v codex >/dev/null && ok "Codex instalado (entre com: codex login)" || echo "  [opcional] Codex: npm i -g @openai/codex"
 echo

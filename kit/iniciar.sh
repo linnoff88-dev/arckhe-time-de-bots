@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Abre o Time de Bots. Cada --instancia tem seus próprios bots, conversas e memória,
-# então dá para ter mais de um time na mesma máquina (ex.: "pessoal" e "trabalho").
+# entêo dá para ter mais de um time na mesma máquina (ex.: "pessoal" e "trabalho").
 #
 # Uso:  kit/iniciar.sh                      -> instância "principal"
 #       kit/iniciar.sh --instancia trabalho -> segundo time, separado
@@ -17,7 +17,7 @@ while [ $# -gt 0 ]; do
     --instancia) instancia="${2:?nome da instância}"; shift 2 ;;
     --tela) tela="${2:?número da tela, ex.: :21}"; shift 2 ;;
     -h|--help) sed -n 2,9p "$0"; exit 0 ;;
-    *) echo "opção desconhecida: $1" >&2; exit 1 ;;
+    *) echo "opçêo desconhecida: $1" >&2; exit 1 ;;
   esac
 done
 
@@ -40,7 +40,7 @@ fi
 
 [ -d "$app/node_modules" ] || { echo "Rode antes: kit/instalar.sh" >&2; exit 1; }
 
-# Linux: o Electron precisa do sandbox com dono root (setuid). Se não estiver assim,
+# Linux: o Electron precisa do sandbox com dono root (setuid). Se nêo estiver assim,
 # abre sem ele e avisa. Para ligar: sudo chown root:root .../chrome-sandbox && sudo chmod 4755 ...
 extra=()
 sandbox="$app/node_modules/electron/dist/chrome-sandbox"
