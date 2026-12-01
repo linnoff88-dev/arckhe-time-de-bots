@@ -1,4 +1,4 @@
-Quero instalar e conferir o Time de Bots neste computador. O kit está na pasta atual (se nêo estiver, clone https://github.com/linnoff88-dev/time-de-bots.git numa pasta nova).
+Quero instalar e conferir o Time de Bots neste computador. O kit está na pasta atual (se nêo estiver, clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git numa pasta nova).
 
 Leia README.md, kit/instalar.sh e kit/iniciar.sh antes de agir. Descubra meu sistema e arquitetura (uname -sm). Confira Node.js 22+ e npm; se faltar, me diga como instalar e espere.
 

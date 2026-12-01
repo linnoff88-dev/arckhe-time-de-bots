@@ -1,6 +1,6 @@
 # Time de Bots — tus bots en la computadora y en la VPS, con tu suscripción
 
-[![Time de Bots](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Time de Bots](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ en la misma máquina. Necesitas Node.js 22+ y una cuenta de Claude o de ChatGPT 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/es/**
 
 ## Qué hay aquí
 
@@ -41,7 +41,7 @@ Quién lo hace: 🧠 tú en una sesión con el asistente · ⚙️ script del ki
 
 | # | Paso | Comando / archivo | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/time-de-bots.git && cd time-de-bots` | 🧠 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git && cd time-de-bots` | 🧠 |
 | 2 | Instalar y probar (193 pruebas) | `kit/instalar.sh` | ⚙️ |
 | 3 | Entrar a tu cuenta (una vez, en la terminal) | `claude` o `codex login` | 🧠 |
 | 4 | Verificar una respuesta real con la suscripción | `node kit/scripts/conferir-resposta.mjs` | ⚙️ |

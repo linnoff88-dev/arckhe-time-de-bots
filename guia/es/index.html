@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time de Bots — tus bots en la computadora y en la VPS, con tu suscripción</title>
 <meta name="description" content="Kit gratuito de ARCKHÉ que instala un panel de bots en Linux, en Mac o en una VPS. Cada bot tiene un rol, memoria y tareas programadas, y responde con tu suscripción de Claude o de Codex, sin clave de API.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --ambs:rgba(250,204,21,.12); --bad:#f87171;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ambs:rgba(250,204,21,.22); --bad:#b91c1c;
     color-scheme:light;
   }
@@ -53,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--ambs)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:#FACC15;color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:#6C67BD;color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:980px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,11 +85,11 @@
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0;margin:.4em 0 0}
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code,h3 code{overflow-wrap:anywhere;font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   h3.parte{font-size:1.25rem;margin:38px 0 18px;padding-top:6px;border-top:1px dashed var(--line)}
@@ -140,7 +141,7 @@
     <a class="sec" href="#faq">FAQ</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/time-de-bots" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-time-de-bots" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -153,10 +154,10 @@
       <p class="lead">Un panel con bots que tienen rol, memoria y tareas programadas. Las respuestas vienen de tu login de Claude o de Codex, sin clave de API.</p>
       <div class="cta">
         <a class="btn" href="#guia">Empezar la guía</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/time-de-bots" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-time-de-bots" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Banner Time de Bots: tus bots con tu suscripción, en la computadora o en una VPS"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner Time de Bots: tus bots con tu suscripción, en la computadora o en una VPS"></figure>
   </div>
 </header>
 
@@ -169,7 +170,7 @@
   <span class="chip">Video</span>
   <h2>Video: Time de Bots en 3 min</h2>
   <p class="sub">Tu equipo de bots con la suscripción que ya pagas: qué hace cada bot, las 3 formas de usarlo, las pruebas del 09/11/2026 y el paso a paso. Audio en portugués.</p>
-  <div style="position:relative;aspect-ratio:16/9;max-width:860px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0c0c10"><iframe src="https://www.youtube-nocookie.com/embed/lA9BHfoVZDo" title="Video: Time de Bots en 3 min" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
+  <div style="position:relative;aspect-ratio:16/9;max-width:860px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0a0a14"><iframe src="https://www.youtube-nocookie.com/embed/lA9BHfoVZDo" title="Video: Time de Bots en 3 min" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
   <p style="margin-top:16px"><a class="btn ghost" href="https://youtu.be/lA9BHfoVZDo" target="_blank" rel="noopener">Ver en YouTube</a></p>
 </div></section>
 
@@ -177,7 +178,7 @@
   <span class="chip">Qué es</span>
   <h2>Una app de bots + un kit que instala, verifica y enciende</h2>
   <p class="sub">La app de bots es un programa de computadora (hecho en Electron, licencia MIT). El kit de ARCKHÉ pone esa app a funcionar de la forma correcta: instala, corre las pruebas, abre varios equipos y arma el modo servidor.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Bots con rol, memoria, tareas programadas, conversación en grupo, varios equipos y VPS por túnel SSH" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Bots con rol, memoria, tareas programadas, conversación en grupo, varios equipos y VPS por túnel SSH" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔑 Solo tu suscripción</h3><p>La app acepta solo el login <code>claude.ai</code> de Claude Code o el login de Codex. El <code>kit/iniciar.sh</code> quita las claves de API del entorno antes de abrir.</p></div>
     <div class="card"><h3>🧑‍🤝‍🧑 Bots con rol</h3><p>Cada bot tiene nombre, avatar, instrucciones, memoria y tareas programadas. Conversa con uno o llama a varios juntos en un grupo.</p></div>
@@ -233,7 +234,7 @@
   <div class="step"><div class="b">1</div><div>
     <h3>Descarga el kit</h3>
     <p>Clona el repositorio y entra en la carpeta.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/time-de-bots.git &amp;&amp; cd time-de-bots</span></pre>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git &amp;&amp; cd time-de-bots</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -277,7 +278,7 @@
   <div class="step"><div class="b">8</div><div>
     <h3>Descarga el kit en <code>~/time-de-bots</code></h3>
     <p>Entra al servidor por SSH con un usuario común que tenga sudo (no root). El servicio espera el kit exactamente en esta carpeta.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/time-de-bots.git ~/time-de-bots &amp;&amp; cd ~/time-de-bots</span></pre>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git ~/time-de-bots &amp;&amp; cd ~/time-de-bots</span></pre>
   </div></div>
 
   <div class="step"><div class="b">9</div><div>
@@ -327,7 +328,7 @@
   <div class="pbox">
     <div class="top"><h3>1 · Instalar y verificar en esta computadora</h3><button class="copy" data-alvo="p1">Copiar</button></div>
     <p class="quando">Instala, corre las pruebas, verifica la respuesta real y abre una instancia desechable.</p>
-    <div class="prompt" id="p1">Quiero instalar y verificar Time de Bots en esta computadora. El kit está en la carpeta actual (si no está, clona https://github.com/linnoff88-dev/time-de-bots.git en una carpeta nueva).
+    <div class="prompt" id="p1">Quiero instalar y verificar Time de Bots en esta computadora. El kit está en la carpeta actual (si no está, clona https://github.com/linnoff88-dev/arckhe-time-de-bots.git en una carpeta nueva).
 
 Lee README.md, kit/instalar.sh y kit/iniciar.sh antes de actuar. Descubre mi sistema y arquitectura (uname -sm). Verifica Node.js 22+ y npm; si falta, dime cómo instalarlo y espera.
 
@@ -343,7 +344,7 @@ Al final, entrega: sistema, versión de Node, pruebas que pasaron, si llegó la 
     <p class="quando">Córrelo en el servidor, ya conectado por SSH. Prepara todo, enciende la instancia y verifica que los puertos estén cerrados.</p>
     <div class="prompt" id="p2">Quiero Time de Bots en una VPS Ubuntu 24.04 o más reciente, encendido 24 h y accesible solo por túnel SSH.
 
-Ya entré al servidor por SSH con un usuario común que tiene sudo (no root). Clona https://github.com/linnoff88-dev/time-de-bots.git en ~/time-de-bots (el servicio espera esa ruta). Lee README.md y todos los archivos de kit/vps/ antes de actuar.
+Ya entré al servidor por SSH con un usuario común que tiene sudo (no root). Clona https://github.com/linnoff88-dev/arckhe-time-de-bots.git en ~/time-de-bots (el servicio espera esa ruta). Lee README.md y todos los archivos de kit/vps/ antes de actuar.
 
 Corre kit/vps/instalar-vps.sh y muéstrame el resultado. No abras ningún puerto en el firewall y no cambies nada a 0.0.0.0: VNC y navegador deben quedar en 127.0.0.1.
 
@@ -422,7 +423,7 @@ No inventes integraciones que no tengo. Las tareas programadas solo corren con l
   <div class="wrap">
     <div class="pill">Electron</div><div class="pill">Node.js 22+</div><div class="pill">Claude Code · Codex</div><div class="pill">noVNC · SSH</div>
     <p style="margin-top:18px">Time de Bots · kit, guía y prompts bajo licencia MIT; la app en <code>app/</code> tiene su propia licencia MIT ·
-      <a href="https://github.com/linnoff88-dev/time-de-bots">linnoff88-dev/time-de-bots</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots">linnoff88-dev/time-de-bots</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

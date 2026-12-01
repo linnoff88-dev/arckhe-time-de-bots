@@ -1,6 +1,6 @@
 # Time de Bots — your bots on your computer and on a VPS, through your subscription
 
-[![Time de Bots](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Time de Bots](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ teams on the same machine. You need Node.js 22+ and a Claude account or a ChatGP
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/en/**
 
 ## What's in here
 
@@ -41,7 +41,7 @@ Who does it: 🧠 you in a session with the assistant · ⚙️ kit script · �
 
 | # | Step | Command / file | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/time-de-bots.git && cd time-de-bots` | 🧠 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git && cd time-de-bots` | 🧠 |
 | 2 | Install and test (193 tests) | `kit/instalar.sh` | ⚙️ |
 | 3 | Log in to your account (once, in the terminal) | `claude` or `codex login` | 🧠 |
 | 4 | Check a real reply through the subscription | `node kit/scripts/conferir-resposta.mjs` | ⚙️ |
