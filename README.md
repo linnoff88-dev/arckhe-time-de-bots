@@ -73,7 +73,7 @@ Quem faz: ê°Å¸Â§Â  vocêÂª numa sessêÂ£o com o assistente ê�
 - **Login êÂ© seu.** Nunca cole token ou senha no chat do assistente; o login êÂ© feito por vocêÂª no terminal.
 - **VPS fechada.** Nada fica aberto para a internet: VNC e navegador ouvem sêÂ³ em 127.0.0.1, vocêÂª entra por têÂºnel SSH.
 - **Software experimental**, sem garantia. Teste primeiro com uma instêÂ¢ncia descartêÂ¡vel e faêÂ§a backup de
-  `~/.local/share/time-de-bots/` antes de atualizar.
+  `~/.local/share/arckhe-time-de-bots/` antes de atualizar.
 - No Linux, o sandbox do Electron precisa de um ajuste com sudo: [`kit/COMO-LIGAR-SANDBOX.md`](kit/COMO-LIGAR-SANDBOX.md).
 
 ## DêÂºvidas comuns

@@ -73,7 +73,7 @@ Who does it: 🧠 you in a session with the assistant · ⚙️ kit script · �
 - **The login is yours.** Never paste a token or password into the assistant's chat; you do the login yourself in the terminal.
 - **Closed VPS.** Nothing is left open to the internet: VNC and the browser listen only on 127.0.0.1, you get in through an SSH tunnel.
 - **Experimental software**, no warranty. Test first with a throwaway instance and back up
-  `~/.local/share/time-de-bots/` before updating.
+  `~/.local/share/arckhe-time-de-bots/` before updating.
 - On Linux, the Electron sandbox needs a tweak with sudo: [`kit/COMO-LIGAR-SANDBOX.md`](kit/COMO-LIGAR-SANDBOX.md) (in Portuguese).
 
 ## Common questions

@@ -196,7 +196,7 @@
     <span>Bots · grupo · agenda</span>
   </div>
   <div class="grid g2" style="margin-top:26px">
-    <div class="card"><h3>💻 No seu computador</h3><p>O app abre numa janela, como qualquer programa. Os dados de cada time ficam em <code>~/.local/share/time-de-bots/&lt;instância&gt;</code>.</p></div>
+    <div class="card"><h3>💻 No seu computador</h3><p>O app abre numa janela, como qualquer programa. Os dados de cada time ficam em <code>~/.local/share/arckhe-time-de-bots/&lt;instância&gt;</code>.</p></div>
     <div class="card"><h3>🖥️ Numa VPS, por túnel SSH</h3><p>O servidor cria uma tela virtual e mostra o app no navegador (noVNC), tudo preso em <code>127.0.0.1</code>. Você abre um túnel SSH do seu computador e acessa em <code>http://localhost:6081/vnc.html</code>. Nenhuma porta fica aberta para a internet.</p></div>
   </div>
 </div></section>
@@ -257,7 +257,7 @@
 
   <div class="step"><div class="b">5</div><div>
     <h3>Abra o app</h3>
-    <p>Abre a instância "principal". No Linux, se aparecer o aviso de sandbox desligado, o app funciona assim mesmo; veja como ligar em <a href="https://github.com/linnoff88-dev/time-de-bots/blob/main/kit/COMO-LIGAR-SANDBOX.md" target="_blank" rel="noopener">COMO-LIGAR-SANDBOX.md</a>.</p>
+    <p>Abre a instância "principal". No Linux, se aparecer o aviso de sandbox desligado, o app funciona assim mesmo; veja como ligar em <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/blob/main/kit/COMO-LIGAR-SANDBOX.md" target="_blank" rel="noopener">COMO-LIGAR-SANDBOX.md</a>.</p>
 <pre><span class="k">kit/iniciar.sh</span></pre>
   </div></div>
 
@@ -269,7 +269,7 @@
   <div class="step"><div class="b">7</div><div>
     <h3>(Opcional) Abra um segundo time</h3>
     <p>Instância é uma cópia separada do app, com bots, conversas e memória próprios. O nome aceita letras, números, <code>-</code> e <code>_</code>.</p>
-<pre><span class="k">kit/iniciar.sh --instancia trabalho</span>   <span class="c"># dados em ~/.local/share/time-de-bots/trabalho</span></pre>
+<pre><span class="k">kit/iniciar.sh --instancia trabalho</span>   <span class="c"># dados em ~/.local/share/arckhe-time-de-bots/trabalho</span></pre>
   </div></div>
 
   <h3 class="parte">Numa VPS (ligado 24 h)</h3>
@@ -322,7 +322,7 @@
 <section id="prompts"><div class="wrap">
   <span class="chip">Prompts prontos</span>
   <h2>Peça para o assistente fazer por você</h2>
-  <p class="sub">Cole no Claude Code ou no Codex. Os mesmos textos estêo em <a href="https://github.com/linnoff88-dev/time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a>. O login continua sendo seu: o assistente para e espera você entrar na conta.</p>
+  <p class="sub">Cole no Claude Code ou no Codex. Os mesmos textos estêo em <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a>. O login continua sendo seu: o assistente para e espera você entrar na conta.</p>
 
   <div class="pbox">
     <div class="top"><h3>1 · Instalar e conferir neste computador</h3><button class="copy" data-alvo="p1">Copiar</button></div>
@@ -400,7 +400,7 @@ Nêo invente integrações que eu nêo tenho. Tarefas agendadas só rodam com o 
     <div class="card"><h3>🧱 Sandbox no Linux</h3><p>O sandbox do Electron é uma proteçêo que separa as telas do app do resto do sistema; sem ele o app abre igual, só com menos proteçêo. Para ligar (uma vez, depois de cada <code>npm ci</code>), com sudo:</p><pre><span class="k">cd app/node_modules/electron/dist</span>
 <span class="k">sudo chown root:root chrome-sandbox</span>
 <span class="k">sudo chmod 4755 chrome-sandbox</span></pre></div>
-    <div class="card"><h3>💾 Backup</h3><p>Antes de atualizar, copie a pasta de dados <code>~/.local/share/time-de-bots/</code>. Lá ficam bots, conversas e memória de cada time.</p></div>
+    <div class="card"><h3>💾 Backup</h3><p>Antes de atualizar, copie a pasta de dados <code>~/.local/share/arckhe-time-de-bots/</code>. Lá ficam bots, conversas e memória de cada time.</p></div>
   </div>
 </div></section>
 

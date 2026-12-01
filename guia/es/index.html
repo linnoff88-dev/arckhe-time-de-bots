@@ -196,7 +196,7 @@
     <span>Bots · grupo · agenda</span>
   </div>
   <div class="grid g2" style="margin-top:26px">
-    <div class="card"><h3>💻 En tu computadora</h3><p>La app se abre en una ventana, como cualquier programa. Los datos de cada equipo quedan en <code>~/.local/share/time-de-bots/&lt;instancia&gt;</code>.</p></div>
+    <div class="card"><h3>💻 En tu computadora</h3><p>La app se abre en una ventana, como cualquier programa. Los datos de cada equipo quedan en <code>~/.local/share/arckhe-time-de-bots/&lt;instancia&gt;</code>.</p></div>
     <div class="card"><h3>🖥️ En una VPS, por túnel SSH</h3><p>El servidor crea una pantalla virtual y muestra la app en el navegador (noVNC), todo limitado a <code>127.0.0.1</code>. Abres un túnel SSH desde tu computadora y entras en <code>http://localhost:6081/vnc.html</code>. Ningún puerto queda abierto a internet.</p></div>
   </div>
 </div></section>
@@ -257,7 +257,7 @@
 
   <div class="step"><div class="b">5</div><div>
     <h3>Abre la app</h3>
-    <p>Abre la instancia "principal". En Linux, si aparece el aviso de sandbox desactivado, la app funciona igual; mira cómo activarlo en <a href="https://github.com/linnoff88-dev/time-de-bots/blob/main/kit/COMO-LIGAR-SANDBOX.md" target="_blank" rel="noopener">COMO-LIGAR-SANDBOX.md</a> (en portugués).</p>
+    <p>Abre la instancia "principal". En Linux, si aparece el aviso de sandbox desactivado, la app funciona igual; mira cómo activarlo en <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/blob/main/kit/COMO-LIGAR-SANDBOX.md" target="_blank" rel="noopener">COMO-LIGAR-SANDBOX.md</a> (en portugués).</p>
 <pre><span class="k">kit/iniciar.sh</span></pre>
   </div></div>
 
@@ -269,7 +269,7 @@
   <div class="step"><div class="b">7</div><div>
     <h3>(Opcional) Abre un segundo equipo</h3>
     <p>Una instancia es una copia separada de la app, con sus propios bots, conversaciones y memoria. El nombre acepta letras, números, <code>-</code> y <code>_</code>.</p>
-<pre><span class="k">kit/iniciar.sh --instancia trabalho</span>   <span class="c"># datos en ~/.local/share/time-de-bots/trabalho</span></pre>
+<pre><span class="k">kit/iniciar.sh --instancia trabalho</span>   <span class="c"># datos en ~/.local/share/arckhe-time-de-bots/trabalho</span></pre>
   </div></div>
 
   <h3 class="parte">En una VPS (encendida 24 h)</h3>
@@ -322,7 +322,7 @@
 <section id="prompts"><div class="wrap">
   <span class="chip">Prompts listos</span>
   <h2>Pídele al asistente que lo haga por ti</h2>
-  <p class="sub">Pégalos en Claude Code o en Codex. Los mismos textos están en <a href="https://github.com/linnoff88-dev/time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a> (en portugués). El login sigue siendo tuyo: el asistente se detiene y espera a que entres a tu cuenta.</p>
+  <p class="sub">Pégalos en Claude Code o en Codex. Los mismos textos están en <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a> (en portugués). El login sigue siendo tuyo: el asistente se detiene y espera a que entres a tu cuenta.</p>
 
   <div class="pbox">
     <div class="top"><h3>1 · Instalar y verificar en esta computadora</h3><button class="copy" data-alvo="p1">Copiar</button></div>
@@ -400,7 +400,7 @@ No inventes integraciones que no tengo. Las tareas programadas solo corren con l
     <div class="card"><h3>🧱 Sandbox en Linux</h3><p>El sandbox de Electron es una protección que separa las pantallas de la app del resto del sistema; sin él la app abre igual, solo con menos protección. Para activarlo (una vez, después de cada <code>npm ci</code>), con sudo:</p><pre><span class="k">cd app/node_modules/electron/dist</span>
 <span class="k">sudo chown root:root chrome-sandbox</span>
 <span class="k">sudo chmod 4755 chrome-sandbox</span></pre></div>
-    <div class="card"><h3>💾 Respaldo</h3><p>Antes de actualizar, copia la carpeta de datos <code>~/.local/share/time-de-bots/</code>. Ahí quedan los bots, conversaciones y memoria de cada equipo.</p></div>
+    <div class="card"><h3>💾 Respaldo</h3><p>Antes de actualizar, copia la carpeta de datos <code>~/.local/share/arckhe-time-de-bots/</code>. Ahí quedan los bots, conversaciones y memoria de cada equipo.</p></div>
   </div>
 </div></section>
 

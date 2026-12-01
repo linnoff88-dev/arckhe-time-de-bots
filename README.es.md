@@ -73,7 +73,7 @@ Quién lo hace: 🧠 tú en una sesión con el asistente · ⚙️ script del ki
 - **El login es tuyo.** Nunca pegues token ni contraseña en el chat del asistente; el login lo haces tú en la terminal.
 - **VPS cerrada.** Nada queda abierto a internet: VNC y navegador escuchan solo en 127.0.0.1, entras por túnel SSH.
 - **Software experimental**, sin garantía. Prueba primero con una instancia desechable y haz un respaldo de
-  `~/.local/share/time-de-bots/` antes de actualizar.
+  `~/.local/share/arckhe-time-de-bots/` antes de actualizar.
 - En Linux, el sandbox de Electron necesita un ajuste con sudo: [`kit/COMO-LIGAR-SANDBOX.md`](kit/COMO-LIGAR-SANDBOX.md) (en portugués).
 
 ## Dudas comunes

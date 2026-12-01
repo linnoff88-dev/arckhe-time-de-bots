@@ -196,7 +196,7 @@
     <span>Bots · group · schedule</span>
   </div>
   <div class="grid g2" style="margin-top:26px">
-    <div class="card"><h3>💻 On your computer</h3><p>The app opens in a window, like any program. Each team's data lives in <code>~/.local/share/time-de-bots/&lt;instance&gt;</code>.</p></div>
+    <div class="card"><h3>💻 On your computer</h3><p>The app opens in a window, like any program. Each team's data lives in <code>~/.local/share/arckhe-time-de-bots/&lt;instance&gt;</code>.</p></div>
     <div class="card"><h3>🖥️ On a VPS, over an SSH tunnel</h3><p>The server creates a virtual screen and shows the app in the browser (noVNC), all bound to <code>127.0.0.1</code>. You open an SSH tunnel from your computer and go to <code>http://localhost:6081/vnc.html</code>. No port is left open to the internet.</p></div>
   </div>
 </div></section>
@@ -257,7 +257,7 @@
 
   <div class="step"><div class="b">5</div><div>
     <h3>Open the app</h3>
-    <p>Opens the "principal" instance. On Linux, if you see the sandbox-disabled warning, the app works anyway; see how to enable it in <a href="https://github.com/linnoff88-dev/time-de-bots/blob/main/kit/COMO-LIGAR-SANDBOX.md" target="_blank" rel="noopener">COMO-LIGAR-SANDBOX.md</a> (in Portuguese).</p>
+    <p>Opens the "principal" instance. On Linux, if you see the sandbox-disabled warning, the app works anyway; see how to enable it in <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/blob/main/kit/COMO-LIGAR-SANDBOX.md" target="_blank" rel="noopener">COMO-LIGAR-SANDBOX.md</a> (in Portuguese).</p>
 <pre><span class="k">kit/iniciar.sh</span></pre>
   </div></div>
 
@@ -269,7 +269,7 @@
   <div class="step"><div class="b">7</div><div>
     <h3>(Optional) Open a second team</h3>
     <p>An instance is a separate copy of the app, with its own bots, chats and memory. The name accepts letters, numbers, <code>-</code> and <code>_</code>.</p>
-<pre><span class="k">kit/iniciar.sh --instancia trabalho</span>   <span class="c"># data in ~/.local/share/time-de-bots/trabalho</span></pre>
+<pre><span class="k">kit/iniciar.sh --instancia trabalho</span>   <span class="c"># data in ~/.local/share/arckhe-time-de-bots/trabalho</span></pre>
   </div></div>
 
   <h3 class="parte">On a VPS (running 24/7)</h3>
@@ -322,7 +322,7 @@
 <section id="prompts"><div class="wrap">
   <span class="chip">Ready-made prompts</span>
   <h2>Ask the assistant to do it for you</h2>
-  <p class="sub">Paste them into Claude Code or Codex. The same texts are in <a href="https://github.com/linnoff88-dev/time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a> (in Portuguese). The login is still yours: the assistant stops and waits for you to log in.</p>
+  <p class="sub">Paste them into Claude Code or Codex. The same texts are in <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a> (in Portuguese). The login is still yours: the assistant stops and waits for you to log in.</p>
 
   <div class="pbox">
     <div class="top"><h3>1 · Install and check on this computer</h3><button class="copy" data-alvo="p1">Copy</button></div>
@@ -400,7 +400,7 @@ Don't make up integrations I don't have. Scheduled tasks only run with the app o
     <div class="card"><h3>🧱 Sandbox on Linux</h3><p>The Electron sandbox is a protection that separates the app's screens from the rest of the system; without it the app opens the same, just with less protection. To enable it (once, after each <code>npm ci</code>), with sudo:</p><pre><span class="k">cd app/node_modules/electron/dist</span>
 <span class="k">sudo chown root:root chrome-sandbox</span>
 <span class="k">sudo chmod 4755 chrome-sandbox</span></pre></div>
-    <div class="card"><h3>💾 Backup</h3><p>Before updating, copy the data folder <code>~/.local/share/time-de-bots/</code>. That's where each team's bots, chats and memory live.</p></div>
+    <div class="card"><h3>💾 Backup</h3><p>Before updating, copy the data folder <code>~/.local/share/arckhe-time-de-bots/</code>. That's where each team's bots, chats and memory live.</p></div>
   </div>
 </div></section>
 

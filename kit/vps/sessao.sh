@@ -2,10 +2,10 @@
 # Uma instância do Time de Bots num servidor sem monitor:
 #   tela virtual (Xvfb) + app + acesso pelo navegador (noVNC), tudo preso em 127.0.0.1.
 # Você entra por um túnel SSH; nada fica aberto para a internet.
-# Chamado pelo serviço time-de-bots@<nome>; config em ~/.config/time-de-bots/<nome>.env
+# Chamado pelo serviço time-de-bots@<nome>; config em ~/.config/arckhe-time-de-bots/<nome>.env
 set -euo pipefail
 nome="${1:?uso: sessao.sh <nome-da-instancia>}"
-conf="$HOME/.config/time-de-bots/$nome.env"
+conf="$HOME/.config/arckhe-time-de-bots/$nome.env"
 [ -f "$conf" ] || { echo "falta $conf (rode kit/vps/nova-instancia.sh $nome)" >&2; exit 1; }
 # shellcheck disable=SC1090
 source "$conf"   # TELA=:21  PORTA_VNC=5921  PORTA_WEB=6081  TAMANHO=1440x900

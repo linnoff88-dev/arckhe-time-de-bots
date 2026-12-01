@@ -3,7 +3,7 @@
 Kit + guia (PT/EN/ES) de um painel de bots no computador: cada bot com papel, avatar, memória e tarefas
 agendadas, respondendo pela ASSINATURA do Claude ou do Codex (login do CLI, nunca chave de API).
 Roda no Linux (testado ARM64), no Mac e numa VPS (tela virtual + noVNC só em 127.0.0.1, acesso por túnel SSH).
-Várias instâncias = vários times separados (dados em `~/.local/share/time-de-bots/<instância>`).
+Várias instâncias = vários times separados (dados em `~/.local/share/arckhe-time-de-bots/<instância>`).
 
 - Conta/autor: `linnoff88-dev <linnoff88-dev@gmail.com>`. Pages da raiz; guia em `guia/` (+ `guia/en/`, `guia/es/`).
 - `app/` = código de terceiros sob MIT: manter `app/LICENSE` e `app/THIRD_PARTY_NOTICES.md` intactos (exigência da licença).
