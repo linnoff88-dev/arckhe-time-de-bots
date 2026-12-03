@@ -89,4 +89,4 @@ ARCKHÉ kit, guide and prompts: [MIT](LICENSE). The app in `app/` has its own MI
 
 ---
 
-Made by [ARCKHÉ AI](https://ARCKHÉ AI).
+Made by [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
