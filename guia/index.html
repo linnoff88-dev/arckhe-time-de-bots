@@ -207,7 +207,7 @@
   <h2>Escolha onde o seu time vai morar</h2>
   <p class="sub">Dá para começar no computador e depois levar para a VPS. Os três usam o mesmo kit.</p>
   <div class="grid g3">
-    <div class="card"><h3>💻 No seu computador</h3><p>Linux ou Mac, para quem quer os bots à mêo. Testado no Linux; o Mac ainda nêo foi testado.</p><pre><span class="k">kit/iniciar.sh</span></pre></div>
+    <div class="card"><h3>💻 No seu computador</h3><p>Linux ou Mac, para quem quer os bots à mão. Testado no Linux; o Mac ainda não foi testado.</p><pre><span class="k">kit/iniciar.sh</span></pre></div>
     <div class="card"><h3>🗂️ Outro time na mesma máquina</h3><p>Para separar pessoal e trabalho, ou um time por cliente.</p><pre><span class="k">kit/iniciar.sh --instancia trabalho</span></pre></div>
     <div class="card"><h3>🖥️ Numa VPS</h3><p>Bots e tarefas agendadas ligados 24 h, acessados de qualquer lugar.</p><pre><span class="k">kit/vps/nova-instancia.sh principal 1</span></pre></div>
   </div>
@@ -218,9 +218,9 @@
   <h2>O que precisa ter antes</h2>
   <p class="sub">O <code>kit/instalar.sh</code> confere tudo isso e avisa o que falta.</p>
   <div class="grid g3">
-    <div class="card"><h3>Node.js 22+ e npm</h3><p>Baixe em nodejs.org. Confira a versêo:</p><pre><span class="k">node --version</span>   <span class="c"># v22 ou mais</span></pre></div>
-    <div class="card"><h3>Claude Code ou Codex</h3><p>Uma conta Claude (assinatura) ou ChatGPT com Codex, e o programa oficial instalado. Claude Code: <a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">guia de instalaçêo</a>.</p><pre><span class="k">npm i -g @openai/codex</span>   <span class="c"># se for usar o Codex</span></pre></div>
-    <div class="card"><h3>Git</h3><p>Para baixar o kit e atualizar depois. Na VPS: Ubuntu 24.04 ou mais novo e um usuário comum com sudo (nêo root).</p><pre><span class="k">git --version</span></pre></div>
+    <div class="card"><h3>Node.js 22+ e npm</h3><p>Baixe em nodejs.org. Confira a versão:</p><pre><span class="k">node --version</span>   <span class="c"># v22 ou mais</span></pre></div>
+    <div class="card"><h3>Claude Code ou Codex</h3><p>Uma conta Claude (assinatura) ou ChatGPT com Codex, e o programa oficial instalado. Claude Code: <a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">guia de instalação</a>.</p><pre><span class="k">npm i -g @openai/codex</span>   <span class="c"># se for usar o Codex</span></pre></div>
+    <div class="card"><h3>Git</h3><p>Para baixar o kit e atualizar depois. Na VPS: Ubuntu 24.04 ou mais novo e um usuário comum com sudo (não root).</p><pre><span class="k">git --version</span></pre></div>
   </div>
 </div></section>
 
@@ -239,13 +239,13 @@
 
   <div class="step"><div class="b">2</div><div>
     <h3>Instale e rode os testes</h3>
-    <p>Confere Node e npm, instala as dependências, baixa os arquivos do app (conferidos por checksum) e roda os 193 testes. Nêo entra em conta nenhuma.</p>
+    <p>Confere Node e npm, instala as dependências, baixa os arquivos do app (conferidos por checksum) e roda os 193 testes. Não entra em conta nenhuma.</p>
 <pre><span class="k">kit/instalar.sh</span>   <span class="c"># no fim: "[ok]  193 testes passaram"</span></pre>
   </div></div>
 
   <div class="step"><div class="b">3</div><div>
     <h3>Entre na sua conta (uma vez)</h3>
-    <p>Você mesmo faz o login no terminal. O comando <code>claude</code> abre o Claude Code: na primeira vez ele pede para entrar na sua conta; depois de entrar, saia com <code>/exit</code>. Ainda nêo tem o Claude Code? Veja o <a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">guia de instalaçêo</a>. Use um dos dois:</p>
+    <p>Você mesmo faz o login no terminal. O comando <code>claude</code> abre o Claude Code: na primeira vez ele pede para entrar na sua conta; depois de entrar, saia com <code>/exit</code>. Ainda não tem o Claude Code? Veja o <a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">guia de instalação</a>. Use um dos dois:</p>
 <pre><span class="k">claude</span>         <span class="c"># entre com a sua conta Claude</span>
 <span class="k">codex login</span>    <span class="c"># ou entre com a sua conta do Codex</span></pre>
   </div></div>
@@ -264,7 +264,7 @@
 
   <div class="step"><div class="b">6</div><div>
     <h3>Escolha o provedor e crie o primeiro bot</h3>
-    <p>No app, vá em <strong>Settings → AI subscription</strong>, escolha Claude ou Codex e crie o primeiro bot no botêo <strong>+</strong>. O app já vem com um bot "Assistente" que responde em português.</p>
+    <p>No app, vá em <strong>Settings → AI subscription</strong>, escolha Claude ou Codex e crie o primeiro bot no botão <strong>+</strong>. O app já vem com um bot "Assistente" que responde em português.</p>
   </div></div>
 
   <div class="step"><div class="b">7</div><div>
@@ -277,19 +277,19 @@
 
   <div class="step"><div class="b">8</div><div>
     <h3>Baixe o kit em <code>~/time-de-bots</code></h3>
-    <p>Entre no servidor por SSH com um usuário comum que tenha sudo (nêo root). O serviço espera o kit exatamente nesta pasta.</p>
+    <p>Entre no servidor por SSH com um usuário comum que tenha sudo (não root). O serviço espera o kit exatamente nesta pasta.</p>
 <pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git ~/time-de-bots &amp;&amp; cd ~/time-de-bots</span></pre>
   </div></div>
 
   <div class="step"><div class="b">9</div><div>
     <h3>Prepare o servidor</h3>
-    <p>Instala a tela virtual, o VNC e o noVNC (programas que mostram essa tela no seu navegador) e as bibliotecas do app (com sudo), instala o Node 22 se faltar, deixa os serviços rodando depois que você sai do SSH e roda o <code>kit/instalar.sh</code>. Nêo abre nenhuma porta no firewall. Na VPS, o sandbox também é ligado à parte, com os comandos de <a href="#cuidados">Cuidados</a>.</p>
+    <p>Instala a tela virtual, o VNC e o noVNC (programas que mostram essa tela no seu navegador) e as bibliotecas do app (com sudo), instala o Node 22 se faltar, deixa os serviços rodando depois que você sai do SSH e roda o <code>kit/instalar.sh</code>. Não abre nenhuma porta no firewall. Na VPS, o sandbox também é ligado à parte, com os comandos de <a href="#cuidados">Cuidados</a>.</p>
 <pre><span class="k">kit/vps/instalar-vps.sh</span></pre>
   </div></div>
 
   <div class="step"><div class="b">10</div><div>
     <h3>Entre na sua conta pelo SSH</h3>
-    <p>O <code>instalar-vps.sh</code> nêo instala o Claude Code nem o Codex: instale no servidor o que for usar (Claude Code pelo <a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">guia de instalaçêo</a>; Codex com <code>sudo npm i -g @openai/codex</code>). No servidor nêo há navegador; no Codex, use o login por código de dispositivo.</p>
+    <p>O <code>instalar-vps.sh</code> não instala o Claude Code nem o Codex: instale no servidor o que for usar (Claude Code pelo <a href="https://code.claude.com/docs/en/setup" target="_blank" rel="noopener">guia de instalação</a>; Codex com <code>sudo npm i -g @openai/codex</code>). No servidor não há navegador; no Codex, use o login por código de dispositivo.</p>
 <pre><span class="k">claude</span>                       <span class="c"># conta Claude</span>
 <span class="k">codex login --device-auth</span>    <span class="c"># ou conta do Codex</span></pre>
   </div></div>
@@ -302,7 +302,7 @@
 
   <div class="step"><div class="b">12</div><div>
     <h3>Abra pelo navegador, via túnel</h3>
-    <p>O túnel SSH leva uma porta do servidor até o seu computador por dentro da conexêo SSH, sem abrir nada para a internet. No <strong>seu</strong> computador, copie o comando que o <code>nova-instancia.sh</code> imprimiu (ou troque <code>usuario@servidor</code> pelo seu usuário e o IP da VPS) e deixe o terminal aberto. Depois, no navegador, entre no endereço e clique em <strong>Connect</strong>.</p>
+    <p>O túnel SSH leva uma porta do servidor até o seu computador por dentro da conexão SSH, sem abrir nada para a internet. No <strong>seu</strong> computador, copie o comando que o <code>nova-instancia.sh</code> imprimiu (ou troque <code>usuario@servidor</code> pelo seu usuário e o IP da VPS) e deixe o terminal aberto. Depois, no navegador, entre no endereço e clique em <strong>Connect</strong>.</p>
 <pre><span class="k">ssh -N -L 6081:127.0.0.1:6081 usuario@servidor</span>
 <span class="c"># no navegador:</span>
 <span class="s">http://localhost:6081/vnc.html</span></pre>
@@ -323,36 +323,36 @@
 <section id="prompts"><div class="wrap">
   <span class="chip">Prompts prontos</span>
   <h2>Peça para o assistente fazer por você</h2>
-  <p class="sub">Cole no Claude Code ou no Codex. Os mesmos textos estêo em <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a>. O login continua sendo seu: o assistente para e espera você entrar na conta.</p>
+  <p class="sub">Cole no Claude Code ou no Codex. Os mesmos textos estão em <a href="https://github.com/linnoff88-dev/arckhe-time-de-bots/tree/main/kit/prompts" target="_blank" rel="noopener"><code>kit/prompts/</code></a>. O login continua sendo seu: o assistente para e espera você entrar na conta.</p>
 
   <div class="pbox">
     <div class="top"><h3>1 · Instalar e conferir neste computador</h3><button class="copy" data-alvo="p1">Copiar</button></div>
     <p class="quando">Instala, roda os testes, confere a resposta real e abre uma instância descartável.</p>
-    <div class="prompt" id="p1">Quero instalar e conferir o Time de Bots neste computador. O kit está na pasta atual (se nêo estiver, clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git numa pasta nova).
+    <div class="prompt" id="p1">Quero instalar e conferir o Time de Bots neste computador. O kit está na pasta atual (se não estiver, clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git numa pasta nova).
 
 Leia README.md, kit/instalar.sh e kit/iniciar.sh antes de agir. Descubra meu sistema e arquitetura (uname -sm). Confira Node.js 22+ e npm; se faltar, me diga como instalar e espere.
 
-Rode kit/instalar.sh e me mostre quantos testes passaram. Nêo use chave de API: quero usar minha assinatura do Claude ou do Codex. Pergunte qual. Eu mesmo faço o login no terminal (claude ou codex login) — nêo peça token, nêo abra arquivos de credencial.
+Rode kit/instalar.sh e me mostre quantos testes passaram. Não use chave de API: quero usar minha assinatura do Claude ou do Codex. Pergunte qual. Eu mesmo faço o login no terminal (claude ou codex login) — não peça token, não abra arquivos de credencial.
 
 Depois do meu login, rode node kit/scripts/conferir-resposta.mjs e me mostre se a resposta veio de verdade. Abra o app com kit/iniciar.sh --instancia teste (uma instância descartável) e me diga onde ficam os dados dela.
 
-No fim, entregue: sistema, versêo do Node, testes que passaram, se a resposta real veio, comando para abrir e o que NêO foi testado. Nêo diga que algo funciona sem ter testado.</div>
+No fim, entregue: sistema, versão do Node, testes que passaram, se a resposta real veio, comando para abrir e o que NÃO foi testado. Não diga que algo funciona sem ter testado.</div>
   </div>
 
   <div class="pbox">
     <div class="top"><h3>2 · Instalar na VPS</h3><button class="copy" data-alvo="p2">Copiar</button></div>
-    <p class="quando">Rode no servidor, já conectado por SSH. Prepara tudo, liga a instância e confere que as portas estêo fechadas.</p>
+    <p class="quando">Rode no servidor, já conectado por SSH. Prepara tudo, liga a instância e confere que as portas estão fechadas.</p>
     <div class="prompt" id="p2">Quero o Time de Bots numa VPS Ubuntu 24.04 ou mais nova, ligado 24 h e acessado só por túnel SSH.
 
-Eu já entrei no servidor por SSH com um usuário comum que tem sudo (nêo root). Clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git em ~/time-de-bots (o serviço espera esse caminho). Leia README.md e todos os arquivos de kit/vps/ antes de agir.
+Eu já entrei no servidor por SSH com um usuário comum que tem sudo (não root). Clone https://github.com/linnoff88-dev/arckhe-time-de-bots.git em ~/time-de-bots (o serviço espera esse caminho). Leia README.md e todos os arquivos de kit/vps/ antes de agir.
 
-Rode kit/vps/instalar-vps.sh e me mostre o resultado. Nêo abra nenhuma porta no firewall e nêo troque nada para 0.0.0.0: VNC e navegador devem ficar em 127.0.0.1.
+Rode kit/vps/instalar-vps.sh e me mostre o resultado. Não abra nenhuma porta no firewall e não troque nada para 0.0.0.0: VNC e navegador devem ficar em 127.0.0.1.
 
-Pare e me peça para fazer o login da conta (claude, ou codex login --device-auth). Eu faço; nêo peça token.
+Pare e me peça para fazer o login da conta (claude, ou codex login --device-auth). Eu faço; não peça token.
 
-Depois ligue a primeira instância com kit/vps/nova-instancia.sh principal 1 e me mostre o comando de túnel que ele imprime. Confira com ss -ltn que as portas estêo só em 127.0.0.1 e com systemctl --user is-active que o serviço está ativo.
+Depois ligue a primeira instância com kit/vps/nova-instancia.sh principal 1 e me mostre o comando de túnel que ele imprime. Confira com ss -ltn que as portas estão só em 127.0.0.1 e com systemctl --user is-active que o serviço está ativo.
 
-No fim, entregue: comando de túnel, endereço para abrir no navegador, como ligar um segundo time (nova-instancia.sh trabalho 2), como desligar (systemctl --user disable --now time-de-bots@principal) e o que nêo foi testado.</div>
+No fim, entregue: comando de túnel, endereço para abrir no navegador, como ligar um segundo time (nova-instancia.sh trabalho 2), como desligar (systemctl --user disable --now time-de-bots@principal) e o que não foi testado.</div>
   </div>
 
   <div class="pbox">
@@ -362,18 +362,18 @@ No fim, entregue: comando de túnel, endereço para abrir no navegador, como lig
 
 Primeiro me pergunte: qual é o meu trabalho e quais 3 tarefas repetidas eu mais queria tirar das minhas costas.
 
-Com as respostas, proponha 3 bots. Para cada um: nome, papel em uma frase, instruções (até 8 linhas, em português, dizendo o que faz, o que nêo faz e o formato da resposta) e, se fizer sentido, uma tarefa agendada (ex.: dias úteis às 8h, "resumo do que preciso fazer hoje").
+Com as respostas, proponha 3 bots. Para cada um: nome, papel em uma frase, instruções (até 8 linhas, em português, dizendo o que faz, o que não faz e o formato da resposta) e, se fizer sentido, uma tarefa agendada (ex.: dias úteis às 8h, "resumo do que preciso fazer hoje").
 
-Me entregue em blocos prontos para eu copiar no app (botêo + para criar bot; instruções editáveis depois). Diga também como chamar os três juntos numa conversa em grupo (@nome ou @everyone).
+Me entregue em blocos prontos para eu copiar no app (botão + para criar bot; instruções editáveis depois). Diga também como chamar os três juntos numa conversa em grupo (@nome ou @everyone).
 
-Nêo invente integrações que eu nêo tenho. Tarefas agendadas só rodam com o app aberto (ou na VPS).</div>
+Não invente integrações que eu não tenho. Tarefas agendadas só rodam com o app aberto (ou na VPS).</div>
   </div>
 </div></section>
 
 <section id="testado"><div class="wrap">
   <span class="chip">O que foi testado</span>
   <h2>Testado em 09/11/2026</h2>
-  <p class="sub">Só o que rodou de verdade. O que nêo está aqui nêo foi conferido.</p>
+  <p class="sub">Só o que rodou de verdade. O que não está aqui não foi conferido.</p>
   <div class="tblw"><table class="tbl">
     <thead><tr><th>Teste</th><th>Resultado</th></tr></thead>
     <tbody>
@@ -382,10 +382,10 @@ Nêo invente integrações que eu nêo tenho. Tarefas agendadas só rodam com o 
       <tr><td>Resposta real pela assinatura Claude (modelo haiku)</td><td class="ok">recebida em 3,8 s, login <code>claude.ai</code></td></tr>
       <tr><td>Duas instâncias ao mesmo tempo no computador</td><td class="ok">abertas, dados separados</td></tr>
       <tr><td>Duas instâncias como serviço na VPS</td><td class="ok">ativas, portas só em 127.0.0.1</td></tr>
-      <tr><td>Resposta real na VPS, Codex, voz, navegador na nuvem, Composio</td><td class="no">nêo testados</td></tr>
+      <tr><td>Resposta real na VPS, Codex, voz, navegador na nuvem, Composio</td><td class="no">não testados</td></tr>
     </tbody>
   </table></div>
-  <p class="nota">Os testes acima foram feitos no Linux. O kit tem suporte ao Mac, mas o Mac ainda nêo foi testado.</p>
+  <p class="nota">Os testes acima foram feitos no Linux. O kit tem suporte ao Mac, mas o Mac ainda não foi testado.</p>
   <p class="nota"><strong>Composio</strong> é um serviço opcional que liga os bots a outros apps seus (e-mail, agenda, planilhas), cada um autorizado por você, com conta e chave da própria Composio. <strong>Navegador na nuvem</strong> é um computador separado, que você hospeda, onde o bot navega na web enquanto você assiste e pode assumir o controle. Os dois vêm desligados.</p>
 </div></section>
 
@@ -395,10 +395,10 @@ Nêo invente integrações que eu nêo tenho. Tarefas agendadas só rodam com o 
   <p class="sub">Software experimental, sem garantia. Teste primeiro com uma instância descartável.</p>
   <div class="grid g3">
     <div class="card"><h3>🔑 Só assinatura</h3><p>O app só aceita o login <code>claude.ai</code> do Claude Code ou o login do Codex. O <code>kit/iniciar.sh</code> remove <code>ANTHROPIC_API_KEY</code>, <code>OPENAI_API_KEY</code> e <code>CODEX_API_KEY</code> do ambiente, para nada ir para cobrança por API sem você ver.</p></div>
-    <div class="card"><h3>📏 Limites continuam</h3><p>A assinatura tem limites de uso e termos do provedor. O painel nêo aumenta isso: vários bots usam a mesma cota.</p></div>
+    <div class="card"><h3>📏 Limites continuam</h3><p>A assinatura tem limites de uso e termos do provedor. O painel não aumenta isso: vários bots usam a mesma cota.</p></div>
     <div class="card"><h3>🙋 O login é seu</h3><p>Nunca cole token ou senha no chat do assistente. O login é feito por você, no terminal.</p></div>
     <div class="card"><h3>🔒 VPS fechada</h3><p>VNC e navegador ouvem só em <code>127.0.0.1</code>. Você entra por túnel SSH; nada fica aberto para a internet.</p></div>
-    <div class="card"><h3>🧱 Sandbox no Linux</h3><p>O sandbox do Electron é uma proteçêo que separa as telas do app do resto do sistema; sem ele o app abre igual, só com menos proteçêo. Para ligar (uma vez, depois de cada <code>npm ci</code>), com sudo:</p><pre><span class="k">cd app/node_modules/electron/dist</span>
+    <div class="card"><h3>🧱 Sandbox no Linux</h3><p>O sandbox do Electron é uma proteção que separa as telas do app do resto do sistema; sem ele o app abre igual, só com menos proteção. Para ligar (uma vez, depois de cada <code>npm ci</code>), com sudo:</p><pre><span class="k">cd app/node_modules/electron/dist</span>
 <span class="k">sudo chown root:root chrome-sandbox</span>
 <span class="k">sudo chmod 4755 chrome-sandbox</span></pre></div>
     <div class="card"><h3>💾 Backup</h3><p>Antes de atualizar, copie a pasta de dados <code>~/.local/share/arckhe-time-de-bots/</code>. Lá ficam bots, conversas e memória de cada time.</p></div>
@@ -409,14 +409,14 @@ Nêo invente integrações que eu nêo tenho. Tarefas agendadas só rodam com o 
   <span class="chip">FAQ</span>
   <h2>Perguntas rápidas</h2>
   <p class="sub">O essencial em poucas linhas.</p>
-  <details><summary>Preciso de chave de API ou pagar por uso?</summary><p>Nêo. O app responde pela sua assinatura do Claude ou do Codex, com o login do programa oficial. As chaves de API sêo tiradas do ambiente antes de abrir.</p></details>
-  <details><summary>As tarefas agendadas rodam com o computador desligado?</summary><p>Nêo. Elas só rodam com o app aberto. Para ficarem ligadas 24 h, use o modo VPS.</p></details>
+  <details><summary>Preciso de chave de API ou pagar por uso?</summary><p>Não. O app responde pela sua assinatura do Claude ou do Codex, com o login do programa oficial. As chaves de API são tiradas do ambiente antes de abrir.</p></details>
+  <details><summary>As tarefas agendadas rodam com o computador desligado?</summary><p>Não. Elas só rodam com o app aberto. Para ficarem ligadas 24 h, use o modo VPS.</p></details>
   <details><summary>Posso ter mais de um time?</summary><p>Sim. Cada <code>--instancia</code> (no computador) ou cada <code>nova-instancia.sh</code> (na VPS) é um time separado, com dados próprios.</p></details>
   <details><summary>Como chamo vários bots numa conversa?</summary><p>Numa conversa em grupo, chame pelo nome com <code>@nome</code>, ou todos com <code>@everyone</code>.</p></details>
-  <details><summary>O Codex funciona?</summary><p>O Codex é uma das opções em Settings → AI subscription, mas a resposta real pelo Codex ainda nêo foi testada (veja a tabela). O teste de resposta do kit confere só o Claude.</p></details>
-  <details><summary>Por que aparece "sandbox do Electron desligado"?</summary><p>No Linux, o sandbox precisa de um ajuste com sudo. Sem ele o app abre igual, com menos isolamento. Os comandos estêo em Cuidados.</p></details>
+  <details><summary>O Codex funciona?</summary><p>O Codex é uma das opções em Settings → AI subscription, mas a resposta real pelo Codex ainda não foi testada (veja a tabela). O teste de resposta do kit confere só o Claude.</p></details>
+  <details><summary>Por que aparece "sandbox do Electron desligado"?</summary><p>No Linux, o sandbox precisa de um ajuste com sudo. Sem ele o app abre igual, com menos isolamento. Os comandos estão em Cuidados.</p></details>
   <details><summary>Meu servidor usa outra porta SSH ou uma chave própria. Como faço o túnel?</summary><p>Acrescente a porta e a chave no mesmo comando: <code>ssh -i ~/.ssh/minha-chave -p 2222 -N -L 6081:127.0.0.1:6081 usuario@servidor</code>. Para o segundo time, outra porta: <code>-L 6082:127.0.0.1:6082</code>. Se a porta 6081 já estiver em uso no seu computador, troque só o primeiro número (ex.: <code>-L 7081:127.0.0.1:6081</code>) e abra <code>http://localhost:7081/vnc.html</code>.</p></details>
-  <details><summary>O <code>conferir-resposta.mjs</code> diz "Login do Claude: NêO". E agora?</summary><p>Rode <code>claude</code> no mesmo usuário que abre o app e entre com a sua conta Claude (nêo com chave de API). Confira com <code>claude auth status</code>: precisa aparecer logado pelo <code>claude.ai</code>. Se o Claude Code nêo estiver instalado, instale pelo site oficial. Na VPS, depois do login, reinicie o time: <code>systemctl --user restart time-de-bots@principal</code>.</p></details>
+  <details><summary>O <code>conferir-resposta.mjs</code> diz "Login do Claude: NÃO". E agora?</summary><p>Rode <code>claude</code> no mesmo usuário que abre o app e entre com a sua conta Claude (não com chave de API). Confira com <code>claude auth status</code>: precisa aparecer logado pelo <code>claude.ai</code>. Se o Claude Code não estiver instalado, instale pelo site oficial. Na VPS, depois do login, reinicie o time: <code>systemctl --user restart time-de-bots@principal</code>.</p></details>
 </div></section>
 
 <footer>
@@ -439,7 +439,7 @@ Nêo invente integrações que eu nêo tenho. Tarefas agendadas só rodam com o 
       try{ localStorage.setItem(KEY, light?'light':'dark'); }catch(e){}
     });
     var MSG_OK='Copiado', MSG_ORIG='Copiar';
-    // botêo de copiar em cada bloco de comando (copia sem os comentários)
+    // botão de copiar em cada bloco de comando (copia sem os comentários)
     document.querySelectorAll('pre').forEach(function(pre){
       var b2=document.createElement('button'); b2.className='copy cpre'; b2.type='button'; b2.textContent=MSG_ORIG;
       b2._txt=function(){ var c=document.importNode(pre,true); c.querySelectorAll('.c').forEach(function(s){s.remove();});
