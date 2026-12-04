@@ -1,6 +1,6 @@
 # Time de Bots — your bots on your computer and on a VPS, through your subscription
 
-[![Time de Bots](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/en/)
+[![Time de Bots](https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/)](https://linnoff88-dev.github.io/arckhe-time-de-bots/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
