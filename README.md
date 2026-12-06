@@ -89,4 +89,4 @@ Kit, guia e prompts do ARCKHÉ AI: [MIT](LICENSE). O app em `app/` tem a própri
 
 ---
 
-Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-time-de-bots).
+Feito pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-time-de-bots/).
